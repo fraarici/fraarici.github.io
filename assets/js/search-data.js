@@ -426,6 +426,11 @@ ninja.data = [{
           description: "",
           section: "Events",handler: () => {
               window.location.href = "/events/2027-03-15/";
+            },},{id: "events-nationale-wiskunde-dagen-2027",
+          title: 'Nationale Wiskunde Dagen 2027',
+          description: "",
+          section: "Events",handler: () => {
+              window.location.href = "/events/2027-04-02/";
             },},{id: "events-synergies-between-jordan-theory-and-operator-algebras",
           title: 'Synergies Between Jordan Theory and Operator Algebras',
           description: "",
